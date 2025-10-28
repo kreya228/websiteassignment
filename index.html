@@ -1,0 +1,1317 @@
+!<Doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Goibibo — Landing Page (Clone) </title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        body {
+            height: 100%;
+            font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            color: #111
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 28px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 0
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 20px;
+            color: #ff6b00
+        }
+
+        .logo .mark {
+            background: #ff6b00;
+            color: #fff;
+            padding: 6px 8px;
+            border-radius: 6px;
+            font-weight: 800
+        }
+
+        nav {
+            display: flex;
+            gap: 18px;
+            align-items: center
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 600
+        }
+
+        .cta {
+            background: #ff6b00;
+            color: #fff;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-weight: 700
+        }
+
+        /* Search card */
+        .hero {
+            background: linear-gradient(180deg, #fff 0%, #f7fbff 100%);
+            padding: 28px;
+            border-radius: 12px;
+            margin-top: 14px;
+            box-shadow: 0 6px 18px rgba(18, 43, 84, 0.06)
+        }
+
+        .search-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            align-items: center
+        }
+
+        .field {
+            background: #fff;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #e8eef8
+        }
+
+        .field label {
+            display: block;
+            font-size: 12px;
+            color: #6b7280;
+            margin-bottom: 6px
+        }
+
+        .field input {
+            width: 100%;
+            border: 0;
+            outline: 0;
+            font-size: 15px
+        }
+
+        .btn-search {
+            grid-column: span 1;
+            background: #ff6b00;
+            color: #fff;
+            padding: 12px;
+            border-radius: 10px;
+            border: 0;
+            font-weight: 700;
+            cursor: pointer
+        }
+
+        .switch {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px
+        }
+
+        /* Sections */
+        .section {
+            margin-top: 22px
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            margin-top: 12px
+        }
+
+        .card {
+            background: #fff;
+            padding: 14px;
+            border-radius: 12px;
+            border: 1px solid #eef3ff;
+            box-shadow: 0 6px 12px rgba(11, 22, 62, 0.03);
+        }
+
+        .card h4 {
+            font-size: 16px;
+            margin-bottom: 8px
+        }
+
+        .card p {
+            font-size: 13px;
+            color: #6b7280
+        }
+
+        /* Popular routes */
+        .route {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            background: linear-gradient(90deg, #fff, #fbfbff);
+            border-radius: 10px
+        }
+
+        .route .from {
+            font-weight: 700
+        }
+
+        /* Responsive */
+        @media (max-width:900px) {
+            .search-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            nav {
+                display: none
+            }
+        }
+
+        @media (max-width:520px) {
+            .search-grid {
+                grid-template-columns: 1fr
+            }
+
+            .cards {
+                grid-template-columns: 1fr
+            }
+
+            header {
+                padding: 10px
+            }
+
+            .logo {
+                font-size: 18px
+            }
+        }
+
+        footer {
+            margin-top: 26px;
+            padding: 22px 0;
+            border-top: 1px solid #eef3ff;
+            font-size: 14px;
+            color: #475569
+        }
+
+        .muted {
+            color: #6b7280
+        }
+
+        .flex {
+            display: flex;
+            align-items: center
+        }
+
+        .space {
+            height: 28px
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f5f6fa;
+            padding: 30px;
+        }
+
+        .offers-section {
+            background: #fff;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .offers-section h2 {
+            margin-bottom: 15px;
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .tabs button {
+            border: none;
+            background: #f0f0f0;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .tabs button.active,
+        .tabs button:hover {
+            background-color: #007bff;
+            color: white;
+        }
+
+        .offers-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 20px;
+        }
+
+        .offer-card {
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.2s ease;
+        }
+
+        .offer-card:hover {
+            transform: scale(1.02);
+        }
+
+        .offer-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .offer-info {
+            padding: 12px;
+        }
+
+        .offer-info h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .offer-info p {
+            font-size: 14px;
+            color: gray;
+        }
+
+        .explore {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .explore button {
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .explore button:hover {
+            background: #0056d2;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            margin: 0;
+            padding: 0;
+            transition: background-color 0.4s, color 0.4s;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #f8f8f8;
+            padding: 15px 40px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 22px;
+            color: #ff5b00;
+        }
+
+        .toggle-switch {
+            position: relative;
+            width: 60px;
+            height: 30px;
+        }
+
+        .toggle-switch input {
+            display: none;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            background-color: #ccc;
+            border-radius: 30px;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            transition: 0.4s;
+        }
+
+        .slider:before {
+            content: "";
+            position: absolute;
+            height: 22px;
+            width: 22px;
+            left: 4px;
+            bottom: 4px;
+            background-color: white;
+            border-radius: 50%;
+            transition: 0.4s;
+        }
+
+        input:checked+.slider {
+            background-color: #333;
+        }
+
+        input:checked+.slider:before {
+            transform: translateX(30px);
+        }
+
+        body.dark-mode {
+            background-color: #121212;
+            color: #ffffff;
+        }
+
+        body.dark-mode header {
+            background-color: #1e1e1e;
+        }
+
+        body.dark-mode h1 {
+            color: #ffb347;
+        }
+
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        img {
+            width: 50%;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .footer {
+            background-color: #f9f9f9;
+            padding: 50px 10%;
+            color: #444;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+            min-width: 200px;
+        }
+
+        .footer-column h3 {
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #000;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #555;
+            cursor: pointer;
+        }
+
+        .footer-column ul li:hover {
+            color: #0071c2;
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        .footer-bottom1 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom2 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom3 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom4 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom5 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom6 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom7 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom8 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom9 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom10 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom11 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom12 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom13 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom14 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom15 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom16 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .footer-bottom17 {
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Goibibo</h1>
+        <label class="toggle-switch">
+            <input type="checkbox" id="darkModeToggle">
+            <span class="slider"></span>
+        </label>
+    </header>
+    <div class="container">
+        <header>
+            <div class="logo"><span class="mark">gb</span> Goibibo </div>
+            <nav>
+                <a href="#">Flights</a>
+                <a href="hotelBooking.html">Hotels</a>
+                <a href="busBooking.html">Buses</a>
+                <a href="trainBooking.html">Trains</a>
+                <a class="cta" href="#">Sign in</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+                <div>
+                    <h1 style="font-size:22px;margin-bottom:6px">Book flights, hotels & buses — all in one place</h1>
+                    <p class="muted">Compare prices and get the best deals across travel partners.</p>
+                </div>
+                <div class="switch muted">✈️ Best fares • Flexible cancellation</div>
+            </div>
+
+            <form class="search-grid"
+                onsubmit="event.preventDefault();alert('Search submitted — replace with real API')">
+                <div class="field">
+                    <label>From</label>
+                    <input type="text" placeholder="City or airport" value="Mumbai (BOM)" />
+                </div>
+
+                <div class="field">
+                    <label>To</label>
+                    <input type="text" placeholder="City or airport" value="Delhi (DEL)" />
+                </div>
+
+                <div class="field">
+                    <label>Departure</label>
+                    <input type="date" />
+                </div>
+
+                <div class="field">
+                    <label>Return</label>
+                    <input type="date" />
+                </div>
+
+                <div class="field">
+                    <label>Travellers & class</label>
+                    <input type="text" placeholder="1 Adult, Economy" />
+                </div>
+
+                <div class="field">
+                    <label>Promo code</label>
+                    <input type="text" placeholder="Optional" />
+                </div>
+
+                <div class="field" style="display:flex;align-items:center;gap:10px">
+                    <label style="width:100%">Add-ons</label>
+                    <div style="margin-left:auto">🙋‍♂️</div>
+                </div>
+
+                <button class="btn-search">Search</button>
+            </form>
+        </section>
+        <section class="section">
+            <h3>Popular routes</h3>
+            <div class="cards" style="margin-top:12px">
+                <div class="card">
+                    <h4>Mumbai → Delhi</h4>
+                    <p class="muted">From ₹2,499 • Non-stop</p>
+                </div>
+                <div class="card">
+                    <h4>Bengaluru → Goa</h4>
+                    <p class="muted">From ₹1,199 • 1 stop</p>
+                </div>
+                <div class="card">
+                    <h4>Hyderabad → Chennai</h4>
+                    <p class="muted">From ₹899 • Multiple carriers</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h3>Top deals for you</h3>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://th.bing.com/th/id/OIP.9e4thjwJHUiIUxxvdVt6pQHaDX?w=349&h=159&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                        alt="img" style="width:100%;height:150px;border-radius:8px;object-fit:cover;margin-bottom:12px">
+                    <h4>Flight + Hotel: Goa Weekend</h4>
+                    <p class="muted">Save up to 30% on select hotels. Prices start from ₹4,499</p>
+                </div>
+                <div class="card">
+                    <img src="https://www.lifeberrys.com/img/article/almora-1623420585-lb.jpg" alt="img"
+                        style="width:100%;height:150px;border-radius:8px;object-fit:cover;margin-bottom:12px">
+                    <h4>Uttarakhand Hill Getaway</h4>
+                    <p class="muted">Trains & buses combo. Flexible refunds.</p>
+                </div>
+                <div class="card">
+                    <img src="data:image/webp;base64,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"
+                        alt="img" style="width:100%;height:150px;border-radius:8px;object-fit:cover;margin-bottom:12px">
+                    <h4>Last-minute Flights</h4>
+                    <p class="muted">Deals on same-day bookings. Limited seats.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="space"></div>
+
+        <footer>
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+
+            </div>
+    </div>
+    </footer>
+    </div>
+    <section class="offers-section">
+        <h2>Offers For You</h2>
+        <div class="tabs">
+            <button class="active">All</button>
+            <button>Bank Offers</button>
+            <button>Flights</button>
+            <button>Hotels</button>
+            <button>Cabs</button>
+            <button>Bus</button>
+            <button>Trains</button>
+        </div>
+
+        <div class="offers-container">
+            <div class="offer-card">
+                <img src="hotel.png" alt="Hotels Offer">
+                <div class="offer-info">
+                    <h3>Up to 52% OFF on Hotels & Homestays!</h3>
+                    <p>Valid till 30th Nov’25</p>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <img src="flight.png" alt="Flights Offer">
+                <div class="offer-info">
+                    <h3>Up to 15% OFF on Flights!</h3>
+                    <p>Valid till 30th Nov’25</p>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <img src="bus.png" alt="Bus Offer">
+                <div class="offer-info">
+                    <h3>Up to 15% OFF on Bus Tickets!</h3>
+                    <p>Valid till 30th Nov’25</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="explore">
+            <button>View all</button>
+        </div>
+    </section>
+    <label class="toggle-switch">
+        <input type="checkbox" id="darkModeToggle">
+        <span class="slider"></span>
+    </label>
+    </header>
+
+    <section>
+        <h2>Hotel Stores on Goibibo</h2>
+        <p>Your one-stop destination to choose hotels, filtered by brands.</p>
+        <img src="hotel1.png" alt="Hotel Le Roi">
+    </section>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>OUR PRODUCTS</h3>
+                <ul>
+                    <li>Domestic Hotels</li>
+                    <li>International Hotels</li>
+                    <li>Domestic Flights</li>
+                    <li>International Flights</li>
+                    <li>Multi-City Flights</li>
+                    <li>Couple Friendly Hotels</li>
+                    <li>Nearby Getaways</li>
+                    <li>Bus Booking</li>
+                    <li>Cab Booking</li>
+                    <li>Airport Cabs Booking</li>
+                    <li>Outstation Cabs Booking</li>
+                    <li>Train Booking</li>
+                    <li>Go Stay</li>
+                    <li>Gift Cards</li>
+                    <li>Trip Money</li>
+                    <li>Goibibo Advertising Solutions</li>
+                    <li>Travel Insurance</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>ABOUT US</h3>
+                <ul>
+                    <li>About Us</li>
+                    <li>Investor Relations</li>
+                    <li>Management</li>
+                    <li>Contact Us</li>
+                    <li>Terms of Services</li>
+                    <li>User Agreement</li>
+                    <li>Privacy</li>
+                    <li>Careers</li>
+                    <li>YouTube Channel</li>
+                    <li>Technology@GoibiboF</li>
+                    <li>Customer Support</li>
+                    <li>Facebook Page</li>
+                    <li>Twitter Handle</li>
+                    <li>Report Security Issues</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>TRAVEL ESSENTIALS</h3>
+                <ul>
+                    <li>PNR Status</li>
+                    <li>Offers</li>
+                    <li>Airline Routes</li>
+                    <li>Train Running Status</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>MORE LINKS</h3>
+                <ul>
+                    <li>Cheap Flights</li>
+                    <li>Hotels Near Me</li>
+                    <li>My Bookings</li>
+                    <li>Cancellation</li>
+                    <li>My Account</li>
+                    <li>Wallet</li>
+                    <li>Advertise with Us</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p><strong>Top Cities in India</strong>
+                | Hotels In Goa | Hotels In Jaipur | Hotels In Mumbai | Hotels In Delhi | Hotels In Shimla |
+                Hotels In Bangalore | Hotels In Manali | Hotels In Ooty | Hotels In Hyderabad|Hotels In Goa |Hotels In
+                Jaipur |
+                Hotels In Delhi |Hotels In Mumbai |Hotels In Puri |Hotels In Udaipur |Hotels In Shimla |Hotels In
+                Mahabaleshwar |
+                Hotels In Mussoorie |Hotels In Rishikesh |Hotels In Bangalore |Hotels In Pondicherry |Hotels In Ooty
+                |Hotels In Mysore |
+                Hotels In Manali |Hotels In Nainital |Hotels In Lonavala |Hotels In Hyderabad |Hotels In Varanasi
+                |Hotels In Digha |
+                Hotels In Chandigarh |Hotels In Mount Abu |Hotels In Darjeeling |Hotels In Ahmedabad |Hotels In Pune
+                |Hotels In Vrindavan |
+                Hotels In Agra |Hotels In Amritsar |Hotels In Matheran |Hotels In Haridwar |Hotels In Chennai |Hotels In
+                Tirupati |Hotels In Kolkata |
+                Hotels In Munnar |Hotels In Indore |Hotels In Gurgaon |Hotels In Jodhpur |Hotels In Gulmarg |Hotels In
+                Srinagar |Hotels In Dehradun |
+                Hotels In Shirdi |Hotels In Ujjain |Hotels In Alibag |Hotels In Lucknow |Hotels In Madurai |Hotels In
+                Dwarka|</p>
+        </div>
+        <div class="footer-bottom1">
+            <p><strong>Popular International Destinations</strong>
+                Hotels in Abu Dhabi |Hotels in Amsterdam |Hotels in Bali |Hotels in Bangkok |Hotels in Barcelona |Hotels
+                in Budapest |Hotels in Colombo |
+                Hotels in Dhaka |Hotels in Dubai |Hotels in Hanoi |Hotels in Ho Chi Minh City |Hotels in Istanbul
+                |Hotels in Jakarta |
+                Hotels in Kathmandu |Hotels in Koh Samui |Hotels in Krabi |Hotels in KualaLumpur |Hotels in Langkawi
+                |Hotels in Las Vegas |
+                Hotels in London |Hotels in Los Angeles |Hotels in Madrid |Hotels in Maldives |Hotels in Melbourne
+                |Hotels in Milan |Hotels in New York |
+                Hotels in Paris |Hotels in Pattaya |Hotels in Phi Phi |Hotels in Phuket |Hotels in Pokhara |Hotels in
+                Prague |Hotels in Rome | Hotels in Seoul |
+                Hotels in Singapore |Hotels in Sydney |Hotels in Toronto |Hotels in Vienna |Hotels in Zurich</p>
+        </div>
+        <div class="footer-bottom2">
+            <p><strong>Best Hotels in India</strong>
+                Fairmont Jaipur |Poovar Island Resort |Grand Hyatt Goa |Hyatt Regency Delhi |Shangri La Bangalore |W Goa
+                |St Regis Goa |Neemrana Fort Palace |
+                Pune Jw Marriot |St Regis Mumbai |Oberoi Udaivilas |The Oberoi New Delhi |The Oberoi Gurgaon |Pragati
+                Resort |Anantya Resorts |Caravela Beach Resort |
+                Hard Rock Hotel Goa |Jw Marriot Juhu |Rambagh Palace Jaipur |Taj Lands End Mumbai |The Lalit New Delhi
+                |The Tamara Coorg |The Lalit Mumbai |
+                The Westin Gurgaon |Radisson Blu Jaipur |Le Meridien Delhi |Noor Mahal Karnal |Riva Beach Resort
+                |Kolkata Novotel |Le Meridian Kochi |
+                Novotel Hyderabad |The Park Hyderabad |Grand Hyatt Mumbai |Jw Marriott Chandigarh |Jaipur Marriott
+                |Suryagarh Jaisalmer |Hilton Jaipur |
+                Taj Lake Palace Udaipur |The Leela Palace Udaipur |Alila Diwa Goa |Evolve Back Coorg |Hyatt Regency
+                Chennai |Le Meridian Goa |Trident Udaipur |
+                Hyatt Ahmedabad |Jai Mahal Palace Jaipur |Le Meridien Jaipur |Evolve Back Hampi |Four Seasons Hotel
+                Mumbai </p>
+        </div>
+        <div class="footer-bottom3">
+            <p><strong>Book Best International Hotels</strong>
+                Adaaran Club Rannalhi Maldives | Marina Bay Sands Singapore | City Max Hotel Dubai | Coco Bodu Hithi
+                Maldives | Mandarin Oriental New York |Omega Hotel Dubai |
+                Taj Dubai |Atlantis Dubai |Adaaran Select Hudhuranfushi Maldives |Amari Phuket |Jw Marriott Dubai
+                |Armani
+                Hotel Dubai |Crowne Plaza Dubai | Grand Hyatt Dubai |
+                Saii Lagoon Maldives |Gevora Hotel Dubai |Hotel Boss Singapore |Pan Pacific Singapore |Baiyoke Sky Hotel
+                Bangkok |Centara Pattaya Hotel |
+                Orchard Hotel Singapore | Park Regis Kris Kin Hotel Dubai | V Hotel Lavender Singapore | Admiral Plaza
+                Hotel
+                Dubai | Ambassador Hotel Bangkok |
+                Dusit Thani Pattaya |
+                Fairmont Dubai | Grand Copthorne Waterfront Singapore | Jacob Garden Hotel Dubai | Orchid Vue Hotel
+                Dubai |
+                Park Royal Singapore |
+                Shangri La Dubai |
+                Shangri La Singapore |
+                Sunbeam Hotel Pattaya |
+                Taj Samudra Colombo |
+                V Hotel Lavender Singapore |
+                Bangkok Palace Hotel |
+                Krabi Resort Krabi |
+                Hilton Pattaya |
+                Hyatt Regency Kathmandu
+            </p>
+        </div>
+        <div class="footer-bottom4">
+            <p><strong>Book Best Resorts in India</strong>
+                Resorts In Wayanad | Resorts In Bangalore | Resorts In Lonavala | Resorts In Munnar | Resorts In
+                Hyderabad | Resorts In Coorg | Resorts In Chikmagalur | Resorts In Ooty | Resorts In Dandeli | Resorts
+                In Pune | Resorts In Goa | Resorts In Pondicherry | Resorts In Alibag | Resorts In Sakleshpur | Resorts
+                In Yercaud | Resorts In Kodaikanal | Resorts In Udaipur | Resorts In Mahabaleshwar | Resorts In Kabini |
+                Resorts In Igatpuri | Resorts In Vagamon | Resorts In Mysore | Resorts In Rishikesh | Resorts In Varkala
+                | Resorts In Jaipur | Resorts In Mahabalipuram | Resorts In Yelagiri | Resorts In Valparai | Resorts In
+                Daman | Resorts In Mandarmani | Resorts In Kumbhalgarh | Resorts In Gokarn | Resorts In Kanakapura |
+                Resorts In Thekkady | Resorts In Matheran | Resorts In Manesar | Resorts In Kumarakom | Resorts In
+                Mumbai | Resorts In Pushkar | Resorts In Bandipur
+            </p>
+        </div>
+        <div class="footer-bottom5">
+            <p><strong>Best Hotel in Europe</strong>
+                Garth Hotel London |
+                The May Fair London |
+                The Connaught Hotel London |
+                The Ritz London |
+                The Tower Hotel London| Hotel Piemonte Rome |
+                Gezi Hotel Bosphorus Istanbul |
+                Chouchou Hotel Paris |
+                CVK Park Bosphorus Istanbul |
+                black elephant Phunphin |
+                Fer Hotel Istanbul |
+                Hotel Regente Madrid |
+                Hotel Camelia Rome |
+                Drawing Hotel Paris |
+                Opera Inn Suites Rome |
+                Nova Hotel & Apartments |
+                Rome Cavalieri Rome |
+                Four Elements Hotel Amsterdam |
+                Hotel Krone Unterstrass Zurich |
+                Hotel Arts Barcelona |
+                Hotel XX Settembre Rome |
+                Garni Hotel Bristol Zurich |
+                Hotel Tamara Amsterdam |
+                Bulgari Hotel Milan |
+                Grand Peninsula Hotel Istanbul |
+                Royal Hotel Zurich |
+                Central Plaza Zurich |
+                Gallery Hotel Barcelona |
+                Pullman Paris Tour Eiffel |
+                Pera Palace Hotel Istanbul |
+                Hotel Roma Tor Vergata |
+                Placid Hotel Zurich |
+                Four Seasons Hotel Paris |
+                Bricks Hotel Istanbul |
+                Hotel Saba Sultan Istanbul |
+                Apple Inn Hotel Amsterdam |
+                Ajwa Hotel Sultanahmet Istanbul |
+                Hotel De La Paix Paris |
+                Hotel Romance Rome |
+                Holiday Inn Paris |
+                Hotel City Garden Amsterdam
+            </p>
+        </div>
+        <div class="footer-bottom6">
+            <p><strong>Popular Bus Routes</strong>
+                delhi to manali bus |
+                jaipur to delhi bus |
+                chandigarh to delhi bus |
+                bangalore to goa bus |
+                mumbai to goa bus |
+                delhi to dehradun bus |
+                delhi to chandigarh bus |
+                bangalore to chennai bus |
+                hyderabad to bangalore bus |
+                bangalore to hyderabad bus |
+                delhi to jaipur bus |
+                chennai to bangalore bus |
+                indore to bhopal bus |
+                delhi to shimla bus |
+                kolkata to siliguri bus
+            </p>
+        </div>
+
+        <div class="footer-bottom7">
+            <p><strong>Popular Cab Routes</strong>
+                mumbai to vadodara cab |
+                mumbai to pune cab |
+                mumbai to nashik cab |
+                nashik to mumbai cab |
+                pune to mumbai cab |
+                delhi to manali cab |
+                delhi to chandigarh cab |
+                pune to shirdi cab |
+                delhi to jaipur cab |
+                mumbai to surat cab |
+                vadodara to mumbai cab |
+                pune to nashik cab |
+                chandigarh to manali cab |
+                delhi to shimla cab |
+                pune to lonavala cab
+            <div class="footer-bottom8">
+                <p><strong> Popular Train Routes</strong>
+                    delhi to goa train |
+                    chennai to bangalore train |
+                    mumbai to goa train |
+                    mumbai to delhi train |
+                    delhi to mumbai train |
+                    bangalore to chennai train |
+                    bangalore to goa train |
+                    delhi to jaipur train |
+                    patna to gaya train |
+                    delhi to chandigarh train |
+                    jaipur to delhi train |
+                    mysore to bangalore train |
+                    delhi to agra train |
+                    delhi to lucknow train |
+                    mumbai to pune train
+                </p>
+            </div>
+            <div class="footer-bottom9">
+                <p><strong>Popular Flight Sectors</strong>
+                    Kolkata to Delhi Flight |
+                    Hyderabad to Delhi Flight |
+                    Chennai to Hyderabad Flight |
+                    Delhi to Guwahati Flight |
+                    Lucknow to Delhi Flight |
+                    Nagpur to Mumbai Flight |
+                    Ranchi to Delhi Flight |
+                    Ahmedabad to Goa Flight |
+                    Mumbai to Chandigarh Flight |
+                    Pune to Kolkata Flight |
+                    Bangalore to Bhubaneshwar Flight |
+                    Bangalore to Guwahati Flight |
+                    Chennai to Goa Flight |
+                    Chennai to Kolkata Flight |
+                    Delhi to Jaipur Flight |
+                    Delhi to Leh Flight |
+                    Hyderabad to Goa Flight |
+                    Bangalore to Ranchi Flight |
+                    Delhi to Bagdogra Flight |
+                    Srinagar to Delhi Flight
+                </p>
+            </div>
+            <div class="footer-bottom10">
+                <p><strong>Top Routes</strong>
+                    Chandigarh to Delhi Flight |
+                    Delhi to Bhopal Flight |
+                    Delhi to Dehradun Flight |
+                    Delhi to Udaipur Flight |
+                    Hyderabad to Tirupati Flight |
+                    Kolkata to Chennai Flight |
+                    Kolkata to Guwahati Flight |
+                    Mumbai to Amritsar Flight |
+                    Mumbai to Dehradun Flight |
+                    Indore to Goa Flight |
+                    Jaipur to Delhi Flight |
+                    Kolkata to Bagdogra Flight |
+                    Patna to Bangalore Flight |
+                    Varanasi to Delhi Flight |
+                    Ahmedabad to Kolkata Flight |
+                    Delhi to Gorakhpur Flight |
+                    Guwahati to Kolkata Flight |
+                    Indore to Bangalore Flight |
+                    Jaipur to Pune Flight |
+                    Mumbai to Raipur Flight
+                </p>
+            </div>
+            <div class="footer-bottom11">
+                <p><strong> Popular Domestic Routes</strong>
+                    Patna to Kolkata Flight |
+                    Ranchi to Bangalore Flight |
+                    Patna to Delhi Flight |
+                    Bangalore to Goa Flight |
+                    Delhi to Ranchi Flight |
+                    Pune to Nagpur Flight |
+                    Chennai to Coimbatore Flight |
+                    Delhi to Srinagar Flight |
+                    Goa to Mumbai Flight |
+                    Hyderabad to Bangalore Flight |
+                    Indore to Delhi Flight |
+                    Kolkata to Mumbai Flight |
+                    Mumbai to Nagpur Flight |
+                    Mumbai to Varanasi Flight |
+                    Pune to Goa Flight |
+                    Bangalore to Chennai Flight |
+                    Bangalore to Jaipur Flight |
+                    Chennai to Bangalore Flight |
+                    Chennai to Madurai Flight |
+                    Delhi to Indore Flight
+                </p>
+            </div>
+            <div class="footer-bottom12">
+                <p><strong> Top Sectors</strong>
+                    Delhi to Jammu Flight |
+                    Delhi to Varanasi Flight |
+                    Hyderabad to Chennai Flight |
+                    Hyderabad to Mumbai Flight |
+                    Jaipur to Mumbai Flight |
+                    Bangalore to Srinagar Flight |
+                    Bhopal to Chennai Flight |
+                    Chandigarh to Mumbai Flight |
+                    Coimbatore to Ahmedabad Flight |
+                    Coimbatore to Bangalore Flight |
+                    Coimbatore to Mumbai Flight |
+                    Delhi to Chandigarh Flight |
+                    Delhi to Coimbatore Flight |
+                    Delhi to Raipur Flight |
+                    Hyderabad to Kolkata Flight |
+                    Hyderabad to Vijaywada Flight |
+                    Lucknow to Ahmedabad Flight |
+                    Madurai to Chennai Flight
+                </p>
+            </div>
+            <div class="footer-bottom13">
+                <p><strong> Top Airline Sectors</strong>
+                    Delhi to Goa Indigo Flight |
+                    Delhi to Mumbai Indigo Flight |
+                    Mumbai to Delhi Air India Flight |
+                    Delhi to Mumbai Air India Flight |
+                    Delhi to Goa Air India Flight |
+                    Mumbai to Delhi Vistara Flight |
+                    Bangalore to Delhi Indigo Flight |
+                    Delhi to Mumbai Vistara Flight |
+                    Delhi to Bangalore Indigo Flight |
+                    Mumbai to Delhi Indigo Flight |
+                    Delhi to Hyderabad Spicejet Flight |
+                    Delhi to Bangalore Air India Flight |
+                    Kolkata to Delhi Indigo Flight |
+                    Delhi to Kolkata Indigo Flight |
+                    Delhi to Patna Indigo Flight |
+                    Pune to Delhi Indigo Flight |
+                    Kolkata to Bangalore Indigo Flight |
+                    Bangalore to Delhi Air India Flight |
+                    Bangalore to Mumbai Indigo Flight |
+                    Mumbai to Goa Indigo Flight
+                </p>
+            </div>
+            <div class="footer-bottom14">
+                <p><strong>Important Routes</strong>
+                    Madurai to Hyderabad Flight |
+                    Mumbai to Srinagar Flight |
+                    Pune to Ranchi Flight |
+                    Raipur to Hyderabad Flight |
+                    Raipur to Mumbai Flight |
+                    Bhopal to Hyderabad Flight |
+                    Bhubaneshwar to Chennai Flight |
+                    Chennai to Nagpur Flight |
+                    Chennai to Port Blair Flight |
+                    Cochin to Chennai Flight |
+                    Delhi to Mangalore Flight |
+                    Hyderabad to Nagpur Flight |
+                    Jammu to Delhi Flight |
+                    Kolkata to Aizawl Flight |
+                    Lucknow to Hyderabad Flight |
+                    Udaipur to Delhi Flight |
+                    Agartala to Delhi Flight |
+                    Bangalore to Imphal Flight |
+                    Imphal to Guwahati Flight |
+                    Imphal to Kolkata Flight |
+                    Indore to Raipur Flight |
+                    Kozhikode to Chennai Flight |
+                    Mumbai to Imphal Flight
+                </p>
+            </div>
+            <div class="footer-bottom15">
+                <p><strong>Trending Domestic Routes</strong>
+                    Ahmedabad to Mumbai Flight |
+                    Bagdogra to Kolkata Flight |
+                    Bangalore to Udaipur Flight |
+                    Bhopal to Bangalore Flight |
+                    Bhubaneshwar to Mumbai Flight |
+                    Chandigarh to Chennai Flight |
+                    Chennai to Jaipur Flight |
+                    Delhi to Vadodara Flight |
+                    Goa to Pune Flight |
+                    Hyderabad to Coimbatore Flight |
+                    Hyderabad to Patna Flight |
+                    Jaipur to Bangalore Flight |
+                    Lucknow to Kolkata Flight |
+                    Mangalore to Bangalore Flight |
+                    Mumbai to Coimbatore Flight |
+                    Mumbai to Indore Flight |
+                    Mumbai to Rajkot Flight |
+                    Mumbai to Surat Flight |
+                    Mumbai to Vijaywada Flight |
+                    Pune to Chennai Flight |
+                    Bhubaneshwar to Kolkata Flight |
+                    Delhi to Kozhikode Flight |
+                    Mumbai to Jodhpur Flight |
+                    Ranchi to Mumbai Flight |
+                    Vadodara to Chennai Flight
+                </p>
+            </div>
+            <div class="footer-bottom16">
+                <p><strong> New Udaan Sectors</strong>
+                    Guwahati to Rupsi Flight |
+                    Rupsi to Kolkata Flight |
+                    Guwahati to Agartala Flight |
+                    Agartala to Dibrugarh Flight |
+                    Dibrugarh to Agartala Flight |
+                    Agartala to Guwahati Flight |
+                    Guwahati to Pasighat Flight |
+                    Pasighat to Shillong Flight |
+                    Shillong to Pasighat Flight |
+                    Pasighat to Guwahati Flight
+                </p>
+            </div>
+            <div class="footer-bottom17">
+                <p><strong> Travel Insurance</strong>
+                    Travel Insurance for Australia | Travel Insurance for Bali | Travel Insurance for Canada |
+                    Travel Insurance for Dubai - UAE |
+                    Travel Insurance for Europe |
+                    Travel Insurance for Germany |
+                    Travel Insurance for Indonesia |
+                    Travel Insurance for Italy |
+                    Travel Insurance for Japan |
+                    Travel Insurance for Malaysia |
+                    Travel Insurance for Maldives |
+                    Travel Insurance for New Zealand |
+                    Travel Insurance for Singapore |
+                    Travel Insurance for Spain |
+                    Travel Insurance for Sri Lanka |
+                    Travel Insurance for Switzerland |
+                    Travel Insurance for Thailand |
+                    Travel Insurance for Turkey |
+                    Travel Insurance for UK - United Kingdom |
+                    Travel Insurance for USA - United States |
+                    Travel Insurance for Vietnam |
+                    Travel Insurance for Asia |
+                    Travel Insurance for Schengen Visa |
+                    Travel Insurance for Bhutan |
+                    Travel Insurance for China |
+                    Travel Insurance for Hong Kong |
+                    Travel Insurance for Ireland |
+                    Travel Insurance for Nepal |
+                    Travel Insurance for Qatar |
+                    Travel Insurance for Russia |
+                    Travel Insurance for Philippines
+            </div>
+    </footer>
+
+</body>
+</html>
