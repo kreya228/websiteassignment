@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            height: 600vh;
+            width: 100vw;
+            border: 2px solid black;
+        }
+
+        .logo img {
+            width: 10vw;
+            font-size: 20px;
+            display: flex;
+        }
+
+        .navbar2 {
+            list-style-type: none;
+            display: flex;
+            gap: 20px;
+            font-size: 15px;
+            font-family: sans-serif;
+            background-color: rgb(16, 0, 0);
+            border-bottom: 0.5rem solid rgb(14, 0, 0);
+            align-items: center;
+            height: 5vh;
+        }
+
+        .navbar2 img {
+            width: 10vw;
+            display: flex;
+            justify-self: flex-end;
+            text-align: end;
+            float: left;
+        }
+
+        .navbar ul {
+            list-style-type: none;
+            display: flex;
+            gap: 15px;
+            font-size: 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            background-color: white;
+            border-bottom: 0.2rem solid white;
+        }
+
+        .navbar3 {
+            list-style-type: none;
+            display: flex;
+            gap: 20px;
+            font-size: 15px;
+            font-family: sans-serif;
+            background-color: rgb(182, 214, 220);
+            border-bottom: 0.2rem solid rgb(133, 184, 200);
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .navbar3 img {
+            width: 16vw;
+            height: 5vh;
+            display: flex;
+        }
+
+        .navbar img {
+            width: 10vw;
+            height: 5vh;
+            display: flex;
+            margin-left: 20px;
+        }
+
+        .navbar svg {
+            width: 300vw;
+            height: 60vh;
+        }
+
+        .logo {
+            display: flex;
+            width: 200vw;
+            height: 60vh;
+        }
+
+        .para h4 {
+            margin-left: 20px;
+            font-size: 18px;
+            font-family: sans-serif;
+            color: rgb(57, 153, 225);
+        }
+
+        .para1 p {
+            font-size: 15px;
+            font-family: sans-serif;
+            color: black;
+            margin-left: 10px;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .para2 p {
+            font-size: 15px;
+            font-family: sans-serif;
+            color: black;
+            float: right;
+            margin-right: 2px;
+        }
+
+        .icon {
+            width: 45vh;
+            height: 5vh;
+            display: flex;
+        }
+
+        .navbar1ul {
+            display: flex;
+            scrollbar-width: none;
+            overflow-x:auto;
+            width: 100vw;
+        }
+        .navbar1ul a {
+            display:flex;
+        }
+
+        .navlinks {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .navlinks a {
+            color: #333;
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 8px 10px;
+            border-radius: 6px;
+            justify-content: space-between;
+            font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+        .image img {
+            width: 100vw;
+            height: 80vh;
+        }
+
+        .image1 img {
+            width: 100vw;
+            height: 80vh;
+        }
+
+        .text p {
+            font-size: 40px;
+            font-family: Arial, sans-serif;
+            margin-top: 20px;
+            width: 90vh;
+            font-weight: bold;
+            line-height: 0.8;
+        }
+        .text1 p {
+            border-right: 2px solid lightgray;
+            font-size: 13px;
+            color: black;
+            text-align: center;
+            font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            margin-right: 20px;
+        }
+
+        .text2 p {
+            border-right: 2px solid lightgray;
+            font-size: 13px;
+            color: black;
+            text-align: center;
+            font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            margin-right: 20px;
+        }
+
+        .text3 p {
+            font-size: 13px;
+            color: black;
+            text-align: center;
+            font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        }
+
+        .description {
+            display: flex;
+            margin-right: 20px;
+        }
+
+        .text4 {
+            justify-content: center;
+            display: flex;
+            margin-top: 30px;
+        }
+
+        .charging {
+            display: flex;
+            margin-top: 35px;
+            gap: 2px;
+            margin-right: 20px;
+        }
+
+        .charging1 {
+            display: flex;
+            margin-top: 35px;
+            gap: 2px;
+            margin-right: 20px;
+        }
+
+        .ankerimage img {
+            width: 50vw;
+            font-size: 23px;
+            gap: 2px;
+        }
+
+        .ankerprime img {
+            width: 50vw;
+            font-size: 23px;
+        }
+
+        .products a {
+            color: #333;
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 8px 10px;
+            border-radius: 6px;
+            justify-content: space-between;
+            font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+
+        .text5 p {
+            font-size: 25px;
+            font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            margin-top: 20px;
+            width: 90vh;
+            font-weight: bold;
+            line-height: 0.8;
+        }
+
+        .ankerimage1 img {
+            width: 50vw;
+            font-size: 23px;
+            gap: 2px;
+        }
+
+        .ankerprime1 img {
+            width: 50vw;
+            font-size: 23px;
+        }
+
+        .series {
+            font-size: 25px;
+            font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            margin-top: 20px;
+            width: 90vh;
+            font-weight: bold;
+            line-height: 0.8;
+        }
+
+        .sentence {
+            font-size: 25px;
+            font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            margin-top: 20px;
+            width: 90vh;
+            font-weight: bold;
+            line-height: 0.8;
+            margin-bottom: 20px;
+        }
+
+        .gallery-container {
+            position: relative;
+            height: 500px;
+            margin-bottom: 60px;
+        }
+
+        .gallery {
+            display: flex;
+            height: 100%;
+            gap: 20px;
+        }
+
+        .gallery-item {
+            flex: 1;
+            overflow: hidden;
+            position: relative;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-item:hover {
+            flex: 3;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.05);
+        }
+
+        .gallery-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 30px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            color: white;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.4s ease;
+        }
+
+        .gallery-item:hover .gallery-content {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .gallery-content h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .gallery-content p {
+            font-size: 16px;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+
+        @media (max-width: 992px) {
+            .gallery-container {
+                height: 400px;
+            }
+
+            .promo-section {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .promo-content {
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .gallery-container {
+                height: 300px;
+            }
+
+            .section-header h1 {
+                font-size: 30px;
+            }
+
+            .gallery-content h3 {
+                font-size: 20px;
+                font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            }
+
+            .gallery-content p {
+                font-size: 14px;
+                font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            }
+        }
+
+        .selection p {
+            font-size: 25px;
+            font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+            margin-top: 20px;
+            width: 90vh;
+            font-weight: bold;
+            line-height: 0.8;
+        }
+
+        .navbar svg {
+            height: 300px;
+            width: 690px;
+            display: flex;
+            justify-self: center;
+            align-self: flex-start;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        /* .hidden h-[22px] l:block Header_ankerLogo__JwDTs Header_noRootDarkLogo__THoSl{
+
+        } */
+        .navbar svg {
+            height: 200px;
+            width: 350px;
+            display: flex;
+            justify-self: center;
+            align-self: flex-start;
+            margin-top: -93px;
+            margin-left: -610px;
+        }
+        .alignnav{
+            display: flex;
+            justify-content: space-evenly;
+            /* margin-right: -40px; */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="navbar2">
+            <img src="logo1.png" alt="">
+        </div>
+        <div class="navbar3">
+            <img src="https://www.bobvila.com/wp-content/uploads/2024/07/Anker-SOLIX-logo.jpeg?w=1152&h=136"
+                alt="Anker solix logo">
+            <div class="para1">
+                <p>Get up to 26% Off All-News Anker nana Perfect Match for Your iPhone|Shop Now>></p>
+            </div>
+            <div class="para2">
+                <p>Product Recall</p>
+            </div>
+        </div>
+        <div class="alignnav">
+        <div class="navbar">
+            <svg viewBox="0 0 2840 41" fill="none" xmlns="http://www.w3.org/2000/svg"
+                class="hidden h-[22px] l:block Header_ankerLogo__JwDTs Header_noRootDarkLogo__THoSl">
+                <path d="M1451.3 52.1973H1441.27V291.225H1451.3V52.1973Z" fill="#00BEFA"></path>
+                <path
+                    d="M2726.14 137.401L2730.93 109.353C2731.11 108.11 2730.31 107.223 2729.07 107.223H2701.2C2699.95 107.223 2699.07 108.021 2698.89 109.353L2694.1 137.401C2693.92 138.643 2694.72 139.531 2695.96 139.531H2723.83C2725.07 139.531 2725.96 138.732 2726.14 137.401Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2809.57 137.49L2833.36 3.37543C2833.54 2.13281 2832.74 1.33398 2831.5 1.33398H2804.07C2802.83 1.33398 2801.67 1.77777 2800.43 2.5766L2773 20.0621C2772.03 20.8609 2771.58 21.6598 2771.41 22.9024L2766.52 51.5715C2766.08 53.1691 2767.32 53.6129 2768.57 52.8141L2793.95 37.1926H2794.4L2776.55 137.579C2776.38 138.821 2777.18 139.62 2778.42 139.62H2807.44C2808.69 139.62 2809.48 138.821 2809.66 137.579L2809.57 137.49Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2569.92 1.68306C2569.92 1.68306 2569.39 1.32802 2568.95 1.32802H2541.43C2540.28 1.32802 2539.92 2.30436 2539.92 2.74816L2525.46 84.2288H2524.92L2497.05 2.83692C2496.61 1.77181 2495.9 1.23926 2494.66 1.23926H2465.45C2464.3 1.23926 2463.95 2.2156 2463.95 2.6594L2439.89 138.194C2439.89 138.194 2439.89 138.727 2440.07 138.993C2440.25 139.259 2440.6 139.348 2441.05 139.348H2468.56C2469.18 139.348 2469.72 138.815 2469.89 137.928L2484.36 56.3585H2485.07L2512.94 137.75C2513.21 138.815 2513.92 139.259 2515.16 139.259H2544.54C2545.69 139.259 2545.96 138.372 2546.05 137.839L2570.1 2.30437C2570.1 2.30437 2570.1 1.68306 2569.92 1.41678V1.68306Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2642.97 0C2618.92 0 2599.93 9.58595 2589.19 31.7757C2581.82 46.7759 2575.78 84.7647 2575.78 97.9897C2575.78 126.215 2593.8 140.771 2621.05 140.771C2644.84 140.771 2663.83 131.186 2674.84 108.996C2682.2 93.9956 2688.24 56.0068 2688.24 42.7817C2688.24 14.5564 2670.22 0 2642.97 0ZM2627.35 125.771H2627.26V83.3445H2604.9C2604.9 83.3445 2604.9 83.2558 2604.9 83.167L2636.67 15.0002H2636.76V57.3382H2659.22C2659.22 57.3382 2659.22 57.3382 2659.22 57.427L2627.35 125.682V125.771Z"
+                    fill="#00BEFA"></path>
+                <path d="M1732.13 70.1222V139.532H1713.22V70.1222H1689.17V52.6367H1756.36V70.1222H1732.13Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M1829.85 98.7899V139.53H1811.75V101.808C1811.75 91.8667 1808.28 86.8075 1800.03 86.8075C1790.98 86.8075 1785.03 93.3756 1785.03 104.293V139.53H1766.92V48.2861H1785.03V78.7304C1790.09 73.8487 1797.37 70.9196 1805.27 70.9196C1820.53 70.9196 1829.85 81.7482 1829.85 98.8787V98.7899Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M1911.16 111.124H1860.48C1861.98 120.355 1868.02 125.237 1876.9 125.237C1883.11 125.237 1888.35 122.219 1891.1 117.515H1910.18C1905.21 132.071 1892.43 141.391 1876.9 141.391C1857.01 141.391 1842.1 126.125 1842.1 105.976C1842.1 85.8281 1856.92 70.5615 1876.9 70.5615C1896.87 70.5615 1911.51 86.4493 1911.51 105.71C1911.51 107.485 1911.42 109.349 1911.16 111.036V111.124ZM1861.01 98.6981H1893.4C1890.92 90.5323 1884.97 86.0056 1876.9 86.0056C1868.82 86.0056 1863.14 90.7098 1861.01 98.6981Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2043.76 139.532H2026.99L2007.46 90.803L1988.73 139.532H1971.96L1944.53 52.6367H1964.5L1981.54 110.419L2004.44 53.5243H2010.74L2034.18 110.419L2050.86 52.6367H2070.48L2043.76 139.532Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2070.74 105.976C2070.74 85.6505 2086.1 70.5615 2107.05 70.5615C2127.99 70.5615 2143.17 85.5618 2143.17 105.976C2143.17 126.391 2127.64 141.391 2107.05 141.391C2086.45 141.391 2070.74 126.213 2070.74 105.976ZM2124.71 105.976C2124.71 95.1477 2117.34 87.6032 2106.96 87.6032C2096.57 87.6032 2089.03 95.1477 2089.03 105.976C2089.03 116.805 2096.4 124.349 2106.96 124.349C2117.52 124.349 2124.71 116.805 2124.71 105.976Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2196.34 89.2008H2188.53C2178.32 89.2008 2174.24 93.6387 2174.24 104.645V139.527H2156.13V72.4253H2167.85L2171.04 80.5912C2175.75 74.6443 2181.87 72.0703 2190.39 72.0703H2196.34V89.2008Z"
+                    fill="#00BEFA"></path>
+                <path d="M2224.83 48.2861V139.53H2206.72V48.2861H2224.83Z" fill="#00BEFA"></path>
+                <path
+                    d="M2309.59 139.53H2296.19L2294.06 133.938C2288.38 138.82 2281.1 141.483 2273.03 141.483C2252.7 141.483 2237.79 126.216 2237.79 105.979C2237.79 85.7424 2252.7 70.5646 2273.03 70.5646C2279.86 70.5646 2286.16 72.5173 2291.4 76.0676V48.2861H2309.51V139.53H2309.59ZM2292.82 105.979C2292.82 95.4171 2285.01 87.6063 2274.45 87.6063C2263.88 87.6063 2256.16 95.4171 2256.16 105.979C2256.16 116.542 2263.97 124.352 2274.45 124.352C2284.92 124.352 2292.82 116.364 2292.82 105.979Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2335.78 68.702H2325.3V49.3525H2344.92V67.1931C2344.92 79.7081 2337.37 87.1638 2326.28 88.4064V79.4418C2333.11 78.5542 2335.69 73.85 2335.69 68.6132L2335.78 68.702Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2352.91 117.426H2370.57C2370.66 123.373 2375.28 126.391 2381.76 126.391C2386.82 126.391 2391.34 124.172 2391.34 119.734C2391.34 115.296 2385.48 113.787 2378.38 112.545C2367.73 110.769 2354.06 107.929 2354.06 92.0413C2354.06 79.3488 2364.89 70.6504 2381.13 70.6504C2397.38 70.6504 2407.85 79.6151 2407.94 93.0176H2390.63C2390.63 87.6921 2386.9 85.0293 2380.6 85.0293C2374.92 85.0293 2371.64 87.6033 2371.64 91.5087C2371.64 95.9467 2377.32 97.0118 2384.33 98.2544C2395.25 100.207 2409.18 102.604 2409.18 118.846C2409.18 132.604 2398 141.48 2381.13 141.48C2364.27 141.48 2353.09 131.894 2352.91 117.515V117.426Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M1775.27 235.387L1749.35 292.015H1744.73L1718.82 235.387L1710.21 292.104H1690.95L1704.61 205.209H1723.52L1746.95 258.464L1770.56 205.209H1789.47L1803.05 292.104H1783.96L1775.36 235.387H1775.27Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M1810.95 258.643C1810.95 238.318 1826.3 223.229 1847.25 223.229C1868.2 223.229 1883.37 238.229 1883.37 258.643C1883.37 279.058 1867.84 294.058 1847.25 294.058C1826.66 294.058 1810.95 278.88 1810.95 258.643ZM1865 258.643C1865 247.815 1857.63 240.27 1847.25 240.27C1836.86 240.27 1829.32 247.815 1829.32 258.643C1829.32 269.472 1836.69 277.016 1847.25 277.016C1857.81 277.016 1865 269.472 1865 258.643Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M1968.14 258.646C1968.14 278.883 1953.32 294.061 1932.9 294.061C1924.83 294.061 1917.55 291.31 1911.96 286.605L1909.83 292.197H1896.42V200.953H1914.53V228.735C1919.77 225.273 1925.98 223.232 1932.9 223.232C1953.41 223.232 1968.14 238.232 1968.14 258.646ZM1949.68 258.646C1949.68 248.084 1941.96 240.273 1931.39 240.273C1920.83 240.273 1913.11 248.084 1913.11 258.646C1913.11 269.209 1920.92 276.931 1931.39 276.931C1941.87 276.931 1949.68 269.12 1949.68 258.646Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M1999.29 199.263V216.127H1981.19V199.263H1999.29ZM1999.29 225.092V292.193H1981.19V225.092H1999.29Z"
+                    fill="#00BEFA"></path>
+                <path d="M2034.8 200.868V292.112H2016.69V200.868H2034.8Z" fill="#00BEFA"></path>
+                <path
+                    d="M2116.9 263.706H2066.22C2067.73 272.937 2073.76 277.819 2082.64 277.819C2088.85 277.819 2094.09 274.801 2096.84 270.097H2115.92C2110.95 284.653 2098.17 293.973 2082.64 293.973C2062.76 293.973 2047.84 278.707 2047.84 258.558C2047.84 238.41 2062.67 223.144 2082.64 223.144C2102.61 223.144 2117.25 239.031 2117.25 258.292C2117.25 260.067 2117.16 261.931 2116.9 263.618V263.706ZM2066.75 251.28H2099.15C2096.66 243.114 2090.71 238.588 2082.64 238.588C2074.56 238.588 2068.88 243.292 2066.75 251.28Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2156.13 248.792C2156.13 222.875 2175.48 203.348 2200.95 203.348C2222.08 203.348 2238.94 217.372 2243.03 237.964H2224.12C2220.48 227.668 2211.87 221.188 2200.87 221.188C2186.22 221.188 2175.04 233.082 2175.04 248.792C2175.04 264.503 2186.22 276.13 2200.87 276.13C2212.32 276.13 2221.1 269.207 2224.21 258.112H2243.2C2239.21 279.592 2222.35 293.97 2200.87 293.97C2175.39 293.97 2156.04 274.444 2156.04 248.792H2156.13Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2318.56 251.372V292.112H2300.45V254.39C2300.45 244.449 2296.99 239.389 2288.74 239.389C2279.68 239.389 2273.74 245.958 2273.74 256.875V292.112H2255.63V200.868H2273.74V231.312C2278.8 226.431 2286.07 223.502 2293.97 223.502C2309.24 223.502 2318.56 234.33 2318.56 251.461V251.372Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2403.5 292.017H2389.21L2387.7 286.07C2382.02 291.04 2374.39 294.058 2365.96 294.058C2345.72 294.058 2330.81 278.88 2330.81 258.555C2330.81 238.229 2345.72 223.317 2365.96 223.317C2374.57 223.317 2382.2 226.335 2387.97 231.483L2389.92 225.004H2403.5V292.105V292.017ZM2385.66 258.466C2385.66 247.904 2377.94 240.093 2367.38 240.093C2356.81 240.093 2349.09 248.081 2349.09 258.466C2349.09 268.851 2356.81 276.839 2367.38 276.839C2377.94 276.839 2385.66 269.028 2385.66 258.466Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2461.02 241.868H2453.21C2443 241.868 2438.92 246.306 2438.92 257.312V292.194H2420.81V225.092H2432.52L2435.72 233.258C2440.42 227.311 2446.55 224.737 2455.07 224.737H2461.02V241.868Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2501.76 318.204C2483.65 318.204 2470.69 308.885 2467.59 293.618H2485.6C2487.56 299.565 2494.66 302.671 2501.4 302.671C2510.63 302.671 2518.18 296.725 2518.18 286.872V284.387C2512.85 288.204 2506.37 290.334 2499.09 290.334C2480.37 290.334 2465.81 275.689 2465.81 256.783C2465.81 237.877 2480.37 223.144 2499.09 223.144C2507.79 223.144 2515.6 226.339 2521.46 231.753L2524.3 225.007H2536.11V284.21C2536.11 305.245 2523.06 318.115 2501.85 318.115L2501.76 318.204ZM2518.27 256.872C2518.27 246.931 2511.17 239.564 2501.14 239.564C2491.11 239.564 2484.09 246.931 2484.09 256.872C2484.09 266.813 2491.2 274.269 2501.14 274.269C2511.08 274.269 2518.27 266.902 2518.27 256.872Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2571.52 199.263V216.127H2553.42V199.263H2571.52ZM2571.52 225.092V292.193H2553.42V225.092H2571.52Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2651.85 251.546V292.197H2633.74V254.475C2633.74 244.445 2629.93 239.475 2622.03 239.475C2612.71 239.475 2607.03 246.132 2607.03 256.96V292.197H2588.92V225.096H2601.35L2604.98 233.439C2610.04 227.315 2618.03 223.498 2627.17 223.498C2642.44 223.498 2651.85 234.593 2651.85 251.546Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2700.13 318.204C2682.03 318.204 2669.07 308.885 2665.96 293.618H2683.98C2685.93 299.565 2693.03 302.671 2699.78 302.671C2709.01 302.671 2716.56 296.725 2716.56 286.872V284.387C2711.23 288.204 2704.75 290.334 2697.38 290.334C2678.66 290.334 2664.1 275.689 2664.1 256.783C2664.1 237.877 2678.66 223.144 2697.38 223.144C2706.08 223.144 2713.89 226.339 2719.75 231.753L2722.59 225.007H2734.4V284.21C2734.4 305.245 2721.35 318.115 2700.13 318.115V318.204ZM2716.73 256.872C2716.73 246.931 2709.63 239.564 2699.6 239.564C2689.57 239.564 2682.56 246.931 2682.56 256.872C2682.56 266.813 2689.66 274.269 2699.6 274.269C2709.54 274.269 2716.73 266.902 2716.73 256.872Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2847.03 267.08C2847.03 281.015 2834.78 292.199 2819.69 292.199H2782.68V205.304H2818.71C2833.63 205.304 2844.81 214.89 2844.81 227.671C2844.81 235.127 2841.08 242.05 2834.96 246.399C2842.68 250.393 2847.03 257.938 2847.03 267.169V267.08ZM2816.85 221.192H2801.23V239.653H2816.85C2822.8 239.653 2826.53 235.837 2826.53 230.422C2826.53 225.008 2822.8 221.103 2816.85 221.103V221.192ZM2828.21 265.038C2828.21 259.447 2824.13 255.364 2817.92 255.364H2801.23V274.891H2817.92C2824.13 274.891 2828.21 270.808 2828.21 265.038Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2901.26 241.868H2893.45C2883.24 241.868 2879.16 246.306 2879.16 257.312V292.194H2861.05V225.092H2872.77L2875.96 233.258C2880.67 227.311 2886.79 224.737 2895.31 224.737H2901.26V241.868Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M2978.39 292.017H2964.1L2962.59 286.07C2956.91 291.04 2949.28 294.058 2940.85 294.058C2920.61 294.058 2905.7 278.88 2905.7 258.555C2905.7 238.229 2920.61 223.317 2940.85 223.317C2949.46 223.317 2957.09 226.335 2962.86 231.483L2964.81 225.004H2978.39V292.105V292.017ZM2960.64 258.466C2960.64 247.904 2952.92 240.093 2942.36 240.093C2931.79 240.093 2924.07 248.081 2924.07 258.466C2924.07 268.851 2931.79 276.839 2942.36 276.839C2952.92 276.839 2960.64 269.028 2960.64 258.466Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M3058.72 251.546V292.197H3040.61V254.475C3040.61 244.445 3036.8 239.475 3028.9 239.475C3019.58 239.475 3013.9 246.132 3013.9 256.96V292.197H2995.79V225.096H3008.22L3011.85 233.439C3016.91 227.315 3024.9 223.498 3034.04 223.498C3049.31 223.498 3058.72 234.593 3058.72 251.546Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M3142.77 292.112H3129.37L3127.24 286.52C3121.56 291.402 3114.28 294.065 3106.2 294.065C3085.88 294.065 3070.97 278.798 3070.97 258.561C3070.97 238.324 3085.88 223.147 3106.2 223.147C3113.04 223.147 3119.34 225.099 3124.58 228.65V200.868H3142.68V292.112H3142.77ZM3126 258.65C3126 248.088 3118.19 240.277 3107.62 240.277C3097.06 240.277 3089.34 248.088 3089.34 258.65C3089.34 269.212 3097.15 277.023 3107.62 277.023C3118.1 277.023 3126 269.035 3126 258.65Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M3177.92 219.144L3171.8 224.204L3166.92 218.168L3162.03 224.204L3155.91 219.144L3160.35 213.907L3153.87 211.689L3156.53 204.144L3162.83 206.54V199.706H3170.82V206.54L3177.21 204.144L3179.87 211.689L3173.4 213.907L3177.92 219.144Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M1146.05 193.227C1173.75 172.014 1186 149.824 1184.04 121.421C1181.2 79.971 1147.65 52.1895 1109.49 52.1895H999.958V291.838H1043.54V193.227H1095.02L1156.62 291.838H1208.01L1146.23 193.227H1146.05ZM1141.71 121.599C1141.71 139.972 1128.75 150.801 1109.13 150.801H1043.36V94.5274H1109.13C1133.98 94.5274 1141.71 111.658 1141.71 121.599Z"
+                    fill="#00BEFA"></path>
+                <path d="M668.087 202.282L724.272 291.751L776.107 291.84L696.313 164.915L668.087 202.282Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M760.309 52.1895H705.012L591.046 203.701V52.1895H547.288V270.625C547.288 278.702 551.992 288.554 564.507 291.483C569.477 292.637 579.418 291.483 585.365 283.584C586.075 282.607 760.309 52.1895 760.309 52.1895Z"
+                    fill="#00BEFA"></path>
+                <path d="M943.24 150.805H857.232V193.231H943.24V150.805Z" fill="#00BEFA"></path>
+                <path
+                    d="M965.43 52.1895H794.658V270.536C794.658 282.341 804.155 291.838 815.96 291.838H965.43V249.5H838.328V94.6162H965.43V52.1895Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M459.77 52.1913V203.703L345.804 52.1913H290.152V291.751H333.822V109.529C385.479 177.874 464.918 282.876 465.362 283.497C471.309 291.308 481.25 292.55 486.221 291.396C498.736 288.556 503.44 278.615 503.44 270.538V52.1025H459.682L459.77 52.1913Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M112.014 65.0613L0 291.84H48.8174L133.227 121.601L217.548 291.84H265.921L154.707 65.7714C150.624 57.4281 142.103 52.1025 132.783 52.1025C123.996 52.1025 115.919 57.073 112.014 65.0613Z"
+                    fill="#00BEFA"></path>
+                <path
+                    d="M172.813 257.939H143.967C143.967 257.939 143.434 257.673 143.523 257.406L149.115 195.808C149.115 195.364 148.582 195.098 148.316 195.453L86.1846 276.756C86.1846 276.756 86.1846 277.466 86.5396 277.466H115.386C115.386 277.466 115.919 277.732 115.83 277.998L110.238 339.597C110.238 340.041 110.771 340.307 111.037 339.952L173.168 258.649C173.168 258.649 173.168 257.939 172.813 257.939Z"
+                    fill="#00BEFA"></path>
+            </svg>
+        </div>
+
+
+        <div class="icon">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJjdXJyZW50Q29sb3IiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0ibTE2LjMxIDE1LjU2MWw0LjExNCA0LjExNWwtLjg0OC44NDhsLTQuMTIzLTQuMTIzYTcgNyAwIDEgMSAuODU3LS44NE0xNi44IDExYTUuOCA1LjggMCAxIDAtMTEuNiAwYTUuOCA1LjggMCAwIDAgMTEuNiAwIi8+PC9zdmc+"
+                alt="">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLWRhc2hhcnJheT0iMjAiIHN0cm9rZS1kYXNob2Zmc2V0PSIyMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik02IDE5di0xYzAgLTIuMjEgMS43OSAtNCA0IC00aDRjMi4yMSAwIDQgMS43OSA0IDR2MSI+PGFuaW1hdGUgZmlsbD0iZnJlZXplIiBhdHRyaWJ1dGVOYW1lPSJzdHJva2UtZGFzaG9mZnNldCIgZHVyPSIwLjJzIiB2YWx1ZXM9IjIwOzAiLz48L3BhdGg+PHBhdGggZD0iTTEyIDExYy0xLjY2IDAgLTMgLTEuMzQgLTMgLTNjMCAtMS42NiAxLjM0IC0zIDMgLTNjMS42NiAwIDMgMS4zNCAzIDNjMCAxLjY2IC0xLjM0IDMgLTMgM1oiPjxhbmltYXRlIGZpbGw9ImZyZWV6ZSIgYXR0cmlidXRlTmFtZT0ic3Ryb2tlLWRhc2hvZmZzZXQiIGJlZ2luPSIwLjJzIiBkdXI9IjAuMnMiIHZhbHVlcz0iMjA7MCIvPjwvcGF0aD48L2c+PC9zdmc+"
+                alt="">
+            <img
+                src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDQ4IDQ4Ij48ZyBmaWxsPSJub25lIj48cGF0aCBkPSJNMzkgMzJIMTNMOCAxMmgzNnoiLz48cGF0aCBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjQiIGQ9Ik0zIDZoMy41TDggMTJtMCAwbDUgMjBoMjZsNS0yMHoiLz48Y2lyY2xlIGN4PSIxMyIgY3k9IjM5IiByPSIzIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSIzOSIgY3k9IjM5IiByPSIzIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjQiLz48L2c+PC9zdmc+">
+            <img src="record-screen.png" alt="">
+        </div>
+        </div>
+        <div class="navlinks">
+            <div class="navbar ul">
+                <a href="#">PowerBanks</a>
+                <a href="#">Chargers</a>
+                <a href="#">WirelessChargers</a>
+                <a href="#">Cables</a>
+                <a href="#">ACPower</a>
+                <a href="#">HubsandDocks</a>
+                <a href="#">AnkerPrime</a>
+                <a href="#">shop by</a>
+                <a href="#">New Releases</a>
+                <a href="#">Deals</a>
+                <a href="#">Explore & Support</a>
+            </div>
+        </div>
+        <div class="image"><img src="anker.png" alt=""></div>
+        <div class="image1"><img src="spooky.png" alt=""></div>
+
+        <div class="description">
+            <div class="text">
+                <p>The World's No.1 Mobile Charging Brand</p>
+            </div>
+            <div class="text4">
+                <div class="text1">
+                    <p>Available in 146<br>Markets</p>
+                </div>
+                <div class="text2">
+                    <p>200 Million + Global<br> Customers</p>
+                </div>
+                <div class="text3">
+                    <p>Pioneering in Changing<br>Technology for 14 Years</p>
+                </div>
+            </div>
+        </div>
+        <div class="charging">
+            <div class="ankerimage"><img src="power.png" alt=""></div>
+            <div class="ankerprime"><img src="anker prime.png" alt=""></div>
+        </div>
+        <div class="products">
+            <div class="text5">
+                <p>Explore Anker's Top Products By Category</p>
+            </div>
+            <div class="navbar1ul">
+                <a href="#"><img src="12.png"></a>
+                <a href="#"><img src="13.png"></a>
+                <a href="#"><img src="14.png"></a>
+                <a href="#"><img src="15.png" alt=""></a>
+                <a href="#"><img src="16.png" alt=""></a>
+                <a href="#"><img src="17.png"></a>
+                <a href="#"><img src="18.png" alt=""></a>
+            </div>
+            <div class="series">
+                <p>Explore Anker's Flagship Series</p>
+            </div>
+            <div class="charging1">
+                <div class="ankerimage1"><img src="image4.png"></div>
+                <div class="ankerprime1"><img src="image5.png" alt=""></div>
+            </div>
+        </div>
+        <div class="sentence">
+            <p>Power for Every Moment</p>
+        </div>
+        <div class="gallery-container">
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="apple.png" alt="Portable Charger" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>Apple Charging Solutions</h3>
+                        <p>dependable charging for Your Entire Apple Ecosystem</p>
+                        <a href="#" class="btn btn-outline">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="chargers3.png" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>On the Go</h3>
+                        <p>Keep Your Devices Charged on Any Journey</p>
+                        <a href="#" class="btn btn-outline">Shop Now</a>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="charger2.png" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>Workspace Power</h3>
+                        <p>Power Your Productivity Right at Your Desk</p>
+                        <a href="#" class="btn btn-outline">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="chargares4.png" alt="Solar Charger" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>Home Charging</h3>
+                        <p>Reliable Power Solutions for Your Home Devices</p>
+                        <a href="#" class="btn btn-outline">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+
+</body>
+</html>
